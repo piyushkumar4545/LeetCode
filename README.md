@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/piyushkumar4545/LeetCode/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/piyushkumar4545/LeetCode/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/piyushkumar4545/LeetCode/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/piyushkumar4545/LeetCode/tree/master/0216-combination-sum-iii) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/piyushkumar4545/LeetCode/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/piyushkumar4545/LeetCode/tree/master/0338-counting-bits) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/piyushkumar4545/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/piyushkumar4545/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
