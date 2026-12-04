@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/piyushkumar4545/LeetCode/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/piyushkumar4545/LeetCode/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/piyushkumar4545/LeetCode/tree/master/0151-reverse-words-in-a-string) |
+| [0208-implement-trie-prefix-tree](https://github.com/piyushkumar4545/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0399-evaluate-division](https://github.com/piyushkumar4545/LeetCode/tree/master/0399-evaluate-division) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/piyushkumar4545/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1143-longest-common-subsequence](https://github.com/piyushkumar4545/LeetCode/tree/master/1143-longest-common-subsequence) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/piyushkumar4545/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0208-implement-trie-prefix-tree](https://github.com/piyushkumar4545/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/piyushkumar4545/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/piyushkumar4545/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/piyushkumar4545/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/piyushkumar4545/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [1357-apply-discount-every-n-orders](https://github.com/piyushkumar4545/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Topological Sort
 |  |
@@ -264,4 +267,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/piyushkumar4545/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/piyushkumar4545/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
