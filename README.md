@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/piyushkumar4545/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0283-move-zeroes](https://github.com/piyushkumar4545/LeetCode/tree/master/0283-move-zeroes) |
 | [0399-evaluate-division](https://github.com/piyushkumar4545/LeetCode/tree/master/0399-evaluate-division) |
+| [0435-non-overlapping-intervals](https://github.com/piyushkumar4545/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0643-maximum-average-subarray-i](https://github.com/piyushkumar4545/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/piyushkumar4545/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/piyushkumar4545/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/piyushkumar4545/LeetCode/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/piyushkumar4545/LeetCode/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/piyushkumar4545/LeetCode/tree/master/0338-counting-bits) |
+| [0435-non-overlapping-intervals](https://github.com/piyushkumar4545/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/piyushkumar4545/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/piyushkumar4545/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/piyushkumar4545/LeetCode/tree/master/0790-domino-and-tromino-tiling) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/piyushkumar4545/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/piyushkumar4545/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/piyushkumar4545/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/piyushkumar4545/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -248,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/piyushkumar4545/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [1202-smallest-string-with-swaps](https://github.com/piyushkumar4545/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1268-search-suggestions-system](https://github.com/piyushkumar4545/LeetCode/tree/master/1268-search-suggestions-system) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/piyushkumar4545/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
