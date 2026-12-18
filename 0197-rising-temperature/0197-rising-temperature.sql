@@ -1,4 +1,3 @@
-
 SELECT w1.id
 FROM Weather w1
 JOIN Weather w2
