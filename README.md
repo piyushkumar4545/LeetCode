@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/piyushkumar4545/LeetCode/tree/master/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/piyushkumar4545/LeetCode/tree/master/0319-bulb-switcher) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/piyushkumar4545/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/piyushkumar4545/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [3360-stone-removal-game](https://github.com/piyushkumar4545/LeetCode/tree/master/3360-stone-removal-game) |
@@ -374,4 +375,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/piyushkumar4545/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/piyushkumar4545/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
