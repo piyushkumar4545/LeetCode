@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/piyushkumar4545/LeetCode/tree/master/0062-unique-paths) |
 | [0319-bulb-switcher](https://github.com/piyushkumar4545/LeetCode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/piyushkumar4545/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/piyushkumar4545/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/piyushkumar4545/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [3360-stone-removal-game](https://github.com/piyushkumar4545/LeetCode/tree/master/3360-stone-removal-game) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/piyushkumar4545/LeetCode/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/piyushkumar4545/LeetCode/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/piyushkumar4545/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/piyushkumar4545/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/piyushkumar4545/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/piyushkumar4545/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/piyushkumar4545/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0399-evaluate-division](https://github.com/piyushkumar4545/LeetCode/tree/master/0399-evaluate-division) |
+| [0672-bulb-switcher-ii](https://github.com/piyushkumar4545/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/piyushkumar4545/LeetCode/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/piyushkumar4545/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/piyushkumar4545/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -242,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/piyushkumar4545/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0399-evaluate-division](https://github.com/piyushkumar4545/LeetCode/tree/master/0399-evaluate-division) |
+| [0672-bulb-switcher-ii](https://github.com/piyushkumar4545/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/piyushkumar4545/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/piyushkumar4545/LeetCode/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/piyushkumar4545/LeetCode/tree/master/1202-smallest-string-with-swaps) |
